@@ -1,0 +1,395 @@
+/* --- Styles spécifiques pour DoctorsManagement.jsx --- */
+
+/* Conteneur principal du composant de gestion des médecins */
+.doctors-management-container {
+  padding: 1.5rem; /* Espacement intérieur */
+  display: flex;
+  flex-direction: column; /* Organise les éléments en colonne */
+  gap: 1.5rem; /* Espacement entre les sections */
+}
+
+/* En-tête de la page de gestion des médecins */
+.doctor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Aligne les éléments aux extrémités */
+  flex-wrap: wrap; /* Permet le retour à la ligne sur les petits écrans */
+  gap: 1rem; /* Espacement entre les éléments */
+}
+
+/* Titre principal de la page */
+.doctor-title {
+  font-size: 1.5rem; /* Taille de police */
+  font-weight: bold; /* Gras */
+  color: #1f2937; /* Couleur du texte */
+}
+
+/* Description sous le titre */
+.doctor-description {
+  color: #4b5563; /* Couleur du texte */
+  font-size: 0.875rem; /* Petite taille de police */
+}
+
+/* Bouton pour ajouter un nouveau médecin */
+.add-doctor-button {
+  padding: 0.5rem 1rem; /* Espacement intérieur */
+  background-color: #2563eb; /* Couleur de fond bleue */
+  color: white; /* Couleur du texte blanc */
+  border-radius: 0.5rem; /* Bords arrondis */
+  transition: background-color 0.2s ease-in-out; /* Transition douce sur le survol */
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* Espacement entre l'icône et le texte */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* Ombre légère */
+  border: none; /* Pas de bordure */
+  cursor: pointer; /* Curseur pointeur */
+}
+
+.add-doctor-button:hover {
+  background-color: #1d4ed8; /* Couleur de fond plus foncée au survol */
+}
+
+/* Conteneur de la barre de recherche */
+.doctor-search-card {
+  background-color: white; /* Fond blanc */
+  border-radius: 0.75rem; /* Bords arrondis */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* Ombre très légère */
+  border: 1px solid #e5e7eb; /* Bordure fine */
+  padding: 1.5rem; /* Espacement intérieur */
+}
+
+/* Wrapper pour l'icône de recherche et l'input */
+.search-input-wrapper {
+  position: relative;
+  width: 100%; /* Prend toute la largeur disponible */
+}
+
+/* Icône de recherche */
+.search-icon {
+  position: absolute;
+  left: 0.75rem; /* Position à gauche */
+  top: 50%;
+  transform: translateY(-50%); /* Centrage vertical */
+  color: #9ca3af; /* Couleur grise */
+  width: 1rem; /* Taille de l'icône */
+  height: 1rem;
+}
+
+/* Champ de texte de recherche */
+.search-input {
+  width: 100%; /* Prend toute la largeur */
+  padding: 0.5rem 1rem 0.5rem 2.5rem; /* Espacement intérieur, avec marge pour l'icône */
+  border: 1px solid #d1d5db; /* Bordure grise */
+  border-radius: 0.5rem; /* Bords arrondis */
+  outline: none; /* Pas de contour au focus par défaut */
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; /* Transition douce */
+}
+
+.search-input:focus {
+  border-color: #3b82f6; /* Bordure bleue au focus */
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25); /* Ombre bleue au focus */
+}
+
+/* Conteneur de la liste des médecins */
+.doctor-list-card {
+  background-color: white; /* Fond blanc */
+  border-radius: 0.75rem; /* Bords arrondis */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* Ombre très légère */
+  border: 1px solid #e5e7eb; /* Bordure fine */
+}
+
+/* En-tête de la liste des médecins */
+.doctor-list-header {
+  padding: 1.5rem; /* Espacement intérieur */
+  border-bottom: 1px solid #e5e7eb; /* Bordure inférieure */
+}
+
+/* Titre de la liste des médecins */
+.doctor-list-title {
+  font-size: 1.125rem; /* Taille de police */
+  font-weight: 600; /* Gras */
+  color: #1f2937; /* Couleur du texte */
+}
+
+/* Conteneur des éléments individuels de médecin */
+.doctor-items-container {
+  display: flex;
+  flex-direction: column; /* Organise les éléments en colonne */
+}
+
+/* Style pour chaque élément de médecin dans la liste */
+.doctor-item {
+  padding: 1.5rem; /* Espacement intérieur */
+  transition: background-color 0.15s ease-in-out; /* Transition au survol */
+  display: flex;
+  align-items: flex-start; /* Aligne les éléments en haut */
+  justify-content: space-between; /* Aligne les éléments aux extrémités */
+  border-bottom: 1px solid #e5e7eb; /* Bordure inférieure pour la séparation */
+}
+
+.doctor-item:last-child {
+  border-bottom: none; /* Le dernier élément n'a pas de bordure inférieure */
+}
+
+.doctor-item:hover {
+  background-color: #f9fafb; /* Fond légèrement gris au survol */
+}
+
+/* Contenu principal d'un élément de médecin */
+.doctor-item-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem; /* Espacement entre l'avatar et les détails */
+  flex-grow: 1; /* Permet au contenu de prendre de l'espace */
+}
+
+/* Wrapper pour l'avatar du médecin */
+.doctor-avatar-wrapper {
+  padding: 0.75rem; /* Espacement intérieur */
+  background-color: #dbeafe; /* Fond bleu clair */
+  border-radius: 0.5rem; /* Bords arrondis */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; /* Empêche l'avatar de rétrécir */
+}
+
+/* Icône d'avatar du médecin */
+.doctor-avatar-icon {
+  width: 1.5rem; /* Taille de l'icône */
+  height: 1.5rem;
+  color: #2563eb; /* Couleur bleue */
+}
+
+/* Détails des informations du médecin */
+.doctor-info-details {
+  flex: 1; /* Permet aux détails de prendre de l'espace */
+}
+
+/* Nom du médecin et statut */
+.doctor-name-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* Espacement entre le nom et le tag de statut */
+  margin-bottom: 0.5rem; /* Marge inférieure */
+  flex-wrap: wrap; /* Permet le retour à la ligne des tags */
+}
+
+/* Nom du médecin dans la liste */
+.doctor-item-name {
+  font-size: 1.125rem; /* Taille de police */
+  font-weight: 500; /* Semi-gras */
+  color: #1f2937; /* Couleur du texte */
+}
+
+/* Tag "Inactif" pour les médecins */
+.doctor-inactive-tag {
+  padding: 0.25rem 0.5rem; /* Espacement intérieur */
+  background-color: #fee2e2; /* Fond rouge clair */
+  color: #dc2626; /* Texte rouge */
+  font-size: 0.75rem; /* Très petite taille de police */
+  font-weight: 500; /* Semi-gras */
+  border-radius: 9999px; /* Bords très arrondis (cercle/ovale) */
+}
+
+/* Informations de contact du médecin */
+.doctor-contact-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem; /* Espacement entre email et téléphone */
+  font-size: 0.875rem; /* Petite taille de police */
+  color: #4b5563; /* Couleur du texte */
+  margin-bottom: 0.5rem; /* Marge inférieure */
+  flex-wrap: wrap; /* Pour la responsivité */
+}
+
+/* Élément individuel de contact (email/téléphone) */
+.doctor-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem; /* Espacement entre l'icône et le texte */
+}
+
+/* Sections des spécialités et services */
+.doctor-specialties,
+.doctor-services {
+  font-size: 0.875rem; /* Petite taille de police */
+  color: #4b5563; /* Couleur du texte */
+  margin-bottom: 0.25rem; /* Marge inférieure */
+}
+
+/* Libellé des informations (ex: "Spécialités:") */
+.info-label {
+  font-weight: 500; /* Semi-gras */
+}
+
+/* Informations sur les frais de consultation et la date d'adhésion */
+.doctor-fees-joined {
+  display: flex;
+  align-items: center;
+  gap: 1rem; /* Espacement entre les éléments */
+  font-size: 0.875rem; /* Petite taille de police */
+  color: #4b5563; /* Couleur du texte */
+  margin-top: 0.5rem; /* Marge supérieure */
+  flex-wrap: wrap; /* Pour la responsivité */
+}
+
+/* Valeur du tarif de consultation */
+.fee-value {
+  font-weight: 500; /* Semi-gras */
+  color: #1f2937; /* Couleur du texte */
+}
+
+/* Séparateur (le point) */
+.separator {
+  color: #9ca3af; /* Couleur grise */
+}
+
+/* Conteneur des boutons d'action (éditer, supprimer) */
+.doctor-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* Espacement entre les boutons */
+  flex-shrink: 0; /* Empêche les boutons de rétrécir */
+}
+
+/* Style général des boutons d'action */
+.doctor-action-button {
+  padding: 0.5rem; /* Espacement intérieur */
+  color: #2563eb; /* Couleur bleue par défaut */
+  border-radius: 0.5rem; /* Bords arrondis */
+  transition: background-color 0.15s ease-in-out; /* Transition au survol */
+  background: none; /* Pas de fond par défaut */
+  border: none; /* Pas de bordure */
+  cursor: pointer; /* Curseur pointeur */
+}
+
+/* Bouton d'édition au survol */
+.doctor-action-button.edit-button:hover {
+  background-color: #eff6ff; /* Fond bleu très clair au survol */
+}
+
+/* Bouton de suppression */
+.doctor-action-button.delete-button {
+  color: #dc2626; /* Couleur rouge */
+}
+
+/* Bouton de suppression au survol */
+.doctor-action-button.delete-button:hover {
+  background-color: #fef2f2; /* Fond rouge très clair au survol */
+}
+
+/* --- Styles spécifiques au Modal pour DoctorsManagement --- */
+
+/* Taille spécifique pour le modal des médecins, car il est plus grand */
+.modal-card.modal-card-lg {
+  max-width: 64rem; /* Largeur maximale plus grande */
+}
+
+/* Section de formulaire dans le modal */
+.form-section {
+  margin-bottom: 1.5rem; /* Marge inférieure */
+}
+
+/* Titre de section dans le formulaire (ex: "Informations personnelles") */
+.form-section-title {
+  font-size: 1rem; /* Taille de police */
+  font-weight: 500; /* Semi-gras */
+  color: #1f2937; /* Couleur du texte */
+  margin-bottom: 1rem; /* Marge inférieure */
+}
+
+/* Grille pour les checkboxes */
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); /* 1 colonne par défaut */
+  gap: 0.5rem; /* Espacement entre les éléments */
+}
+
+@media (min-width: 640px) { /* Sur les écrans de taille "sm" et plus */
+  .checkbox-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 colonnes */
+  }
+}
+
+/* Grille spécifique à 3 colonnes pour les spécialités/services */
+.checkbox-grid-3-cols {
+  grid-template-columns: repeat(1, 1fr); /* 1 colonne par défaut */
+}
+
+@media (min-width: 768px) { /* Sur les écrans de taille "md" et plus */
+  .checkbox-grid-3-cols {
+    grid-template-columns: repeat(3, 1fr); /* 3 colonnes */
+  }
+}
+
+/* Libellé d'une checkbox */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* Espacement entre la checkbox et le texte */
+  color: #374151; /* Couleur du texte */
+  font-size: 0.875rem; /* Petite taille de police */
+}
+
+/* Texte d'une checkbox */
+.checkbox-text {
+  font-size: 0.875rem; /* Petite taille de police */
+  color: #374151; /* Couleur du texte */
+}
+
+/* Liste du planning */
+.schedule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem; /* Espacement entre les jours */
+}
+
+/* Élément de jour dans le planning */
+.schedule-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem; /* Espacement */
+  padding: 0.75rem; /* Espacement intérieur */
+  background-color: #f9fafb; /* Fond gris très clair */
+  border-radius: 0.5rem; /* Bords arrondis */
+  flex-wrap: wrap; /* Pour la responsivité */
+}
+
+/* Bascule d'activation du jour */
+.schedule-day-toggle {
+  flex-shrink: 0; /* Empêche le jour de rétrécir */
+  width: 5rem; /* Largeur fixe */
+}
+
+.schedule-day-toggle .checkbox-label {
+  font-size: 0.875rem; /* Petite taille de police */
+  font-weight: 500; /* Semi-gras */
+}
+
+/* Inputs de temps pour le planning */
+.schedule-time-inputs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* Espacement entre les inputs et le séparateur */
+}
+
+/* Input de temps */
+.time-input {
+  padding: 0.25rem 0.5rem; /* Espacement intérieur */
+  border: 1px solid #d1d5db; /* Bordure grise */
+  border-radius: 0.25rem; /* Bords légèrement arrondis */
+  font-size: 0.875rem; /* Petite taille de police */
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.time-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+/* Séparateur "à" entre les heures */
+.time-separator {
+  color: #6b7280; /* Couleur grise */
+}

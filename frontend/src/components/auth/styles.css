@@ -1,0 +1,214 @@
+/* ==================== BODY & CONTAINER ==================== */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #e0f2fe;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background: linear-gradient(to bottom right, #e0f2fe, #ffffff, #e0f2fe);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 1rem;
+  border: 1px solid #f3f3f3;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  padding: 2rem;
+}
+
+/* ==================== HEADER ==================== */
+.login-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-header-icon {
+  display: inline-flex;
+  padding: 0.75rem;
+  background-color: #2563eb;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.login-header-icon svg {
+  width: 32px;
+  height: 32px;
+  color: #fff;
+}
+
+.login-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.login-header p {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* ==================== FORM ==================== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.25rem;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db;
+  font-size: 0.875rem;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+}
+
+.input-icon {
+  position: relative;
+}
+
+
+.input-password-button {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #9ca3af;
+}
+
+.input-password-button:hover {
+  color: #4b5563;
+}
+
+/* ==================== BUTTON ==================== */
+button.login-button {
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  color: white;
+  background-color: #2563eb;
+  transition: background 0.3s;
+}
+
+button.login-button:hover {
+  background-color: #1d4ed8;
+}
+
+button.login-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ==================== ERROR ==================== */
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  color: #b91c1c;
+  font-size: 0.875rem;
+}
+
+/* ==================== DEMO ACCOUNTS ==================== */
+.demo-accounts {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.demo-accounts p {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.demo-accounts button {
+  width: 100%;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  color: #374151;
+  border-radius: 0.5rem;
+  border: none;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 0.25rem;
+}
+
+.demo-accounts button:hover {
+  background: #f3f4f6;
+}
+
+/* ==================== FOOTER ==================== */
+.login-footer {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-top: 2rem;
+}
+
+
+/* =============================Icon================ */
+/*styles.css*/
+
+.input-icon-left {
+  position: absolute;
+  top: 50%; /* Centre verticalement */
+  left: 1rem;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  width: 20px;
+  height: 20px;
+}
+
+.input-icon-right {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  width: 20px;
+  height: 20px;
+}
+
+.input-icon-container {
+  position: relative;
+}
+
+.input-icon-container input {
+  /* Assure qu'il y a de la place pour l'icône à gauche */
+  padding-left: 2.5rem; 
+}

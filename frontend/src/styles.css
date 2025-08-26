@@ -1,0 +1,1005 @@
+/* Import de la police Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Base styling */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7f6; /* Fond gris clair */
+  color: #333;
+}
+
+#root {
+  display: flex;
+  min-height: 100vh; /* Hauteur de l'affichage complète */
+}
+
+.App {
+  flex-grow: 1; /* Permet à l'App de prendre toute la largeur disponible */
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Styles de la page de connexion --- */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0); /* Dégradé de bleu */
+}
+
+.login-card {
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+.login-header {
+  margin-bottom: 2rem;
+  color: #2193b0; /* Couleur d'accent */
+}
+
+.login-header-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.login-header-icon svg {
+  width: 4rem;
+  height: 4rem;
+  color: #2193b0;
+}
+
+.login-header h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.login-header p {
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+.error-message {
+  background-color: #fee2e2;
+  color: #dc2626;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.error-message svg {
+  margin-right: 0.5rem;
+  width: 20px;
+  height: 20px;
+}
+
+form > div {
+  margin-bottom: 1.25rem;
+  text-align: left;
+}
+
+form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.input-icon-container {
+  position: relative;
+}
+
+.input-icon-container input,
+.login-card select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  padding-left: 2.75rem; /* Espace pour l'icône */
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #374151;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-icon-container input:focus,
+.login-card select:focus {
+  outline: none;
+  border-color: #2193b0;
+  box-shadow: 0 0 0 3px rgba(33, 147, 176, 0.2);
+}
+
+.input-icon-left {
+  position: absolute;
+  top: 60%; /* Ajusté pour le label */
+  left: 1rem;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  width: 20px;
+  height: 20px;
+  pointer-events: none; /* Permet aux clics de passer à l'input */
+}
+
+/* Style spécifique pour le select de rôle, pour garder un padding uniforme */
+.login-card select {
+  padding-left: 1rem; /* Pas d'icône pour le select */
+}
+
+.input-password-button {
+  background: none;
+  border: none;
+  position: absolute;
+  top: 60%; /* Ajusté pour le label */
+  right: 1rem;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #9ca3af;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-password-button:hover {
+  color: #2193b0;
+}
+
+.login-button {
+  width: 100%;
+  padding: 0.85rem 1.5rem;
+  background-color: #2193b0;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  margin-top: 1rem;
+}
+
+.login-button:hover {
+  background-color: #1a7ea4;
+  transform: translateY(-2px);
+}
+
+.login-button:disabled {
+  background-color: #a7d9e7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.demo-accounts {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.demo-accounts p {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+.demo-accounts button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background-color: #f9fafb;
+  color: #4b5563;
+  padding: 0.6rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+  text-align: left;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.demo-accounts button:hover {
+  background-color: #eff6ff;
+  border-color: #a7d9e7;
+  color: #2193b0;
+}
+
+.demo-accounts button span {
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.login-footer {
+  margin-top: 2.5rem;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+/* --- Styles du Dashboard Layout Container --- */
+.dashboard-layout-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2193b0; /* Coordonné avec la page de connexion */
+  color: white;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  position: sticky; /* Rendre le header sticky */
+  top: 0;
+  width: 100%;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.menu-button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 0.5rem;
+  margin-right: 1rem;
+  display: flex; /* Toujours visible pour le breakpoint mobile */
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 1024px) { /* Sur grand écran (lg), cacher le bouton menu */
+  .menu-button {
+    display: none;
+  }
+}
+
+.app-header-logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.header-logo-icon {
+  color: white;
+  height: 1.5rem;
+  width: 1.5rem;
+  margin-right: 0.5rem;
+}
+
+.header-logo-text {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: bold; /* font-bold */
+}
+
+.app-header-user {
+  display: flex;
+  align-items: center;
+}
+
+.user-greeting {
+  margin-right: 1rem;
+  font-size: 0.9rem;
+}
+
+.logout-button {
+  background-color: #ef4444; /* Red for logout */
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.logout-button:hover {
+  background-color: #dc2626;
+}
+
+.main-content-wrapper {
+  display: flex;
+  flex-grow: 1;
+}
+
+/* --- Styles pour Sidebar.jsx --- */
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 40;
+  display: none; /* Caché par défaut */
+}
+
+@media (max-width: 1023px) { /* Visible sur les petits écrans quand la sidebar est ouverte */
+  .sidebar-overlay {
+    display: block;
+  }
+}
+
+.sidebar {
+  position: fixed; /* Rendre la sidebar fixe */
+  top: 5rem; /* Hauteur de l'en-tête (ajuster si le header a une hauteur différente) */
+  left: 0;
+  height: calc(100vh - 4rem); /* 100% de la hauteur du viewport moins la hauteur du header */
+  width: 250px;
+  background-color: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  z-index: 50;
+  transform: translateX(-100%); /* Caché par défaut */
+  transition: transform 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 1024px) { /* Sur grand écran (lg), la sidebar est toujours visible */
+  .sidebar {
+    transform: translateX(0); /* Toujours visible */
+  }
+}
+
+.sidebar-open {
+  transform: translateX(0); /* Rend la sidebar visible */
+}
+
+.sidebar-closed {
+  transform: translateX(-100%); /* Cache la sidebar */
+}
+
+@media (min-width: 1024px) {
+  .sidebar-closed { /* Override pour toujours montrer sur desktop */
+    transform: translateX(0);
+  }
+}
+
+.sidebar-content-wrapper {
+  padding: 1rem; /* p-4 */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.sidebar-close-button {
+  background: none;
+  border: none;
+  padding: 0.5rem; /* p-2 */
+  border-radius: 0.5rem; /* rounded-lg */
+  transition: background-color 0.2s ease;
+  margin-bottom: 1rem; /* mb-4 */
+  align-self: flex-end; /* Aligne le bouton à droite */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-close-button .icon-small {
+  color: #4b5563; /* text-gray-600 */
+  width: 1.25rem; /* w-5 */
+  height: 1.25rem; /* h-5 */
+}
+
+.sidebar-close-button:hover {
+  background-color: #f3f4f6; /* hover:bg-gray-100 */
+}
+
+@media (min-width: 1024px) {
+  .sidebar-close-button {
+    display: none; /* Cacher le bouton de fermeture sur grand écran */
+  }
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  color: #4b5563;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  border-radius: 0 8px 8px 0; /* Coins arrondis à droite */
+  margin-right: 1rem; /* Espace depuis le bord droit */
+}
+
+.sidebar-link svg {
+  margin-right: 0.75rem;
+  width: 20px;
+  height: 20px;
+}
+
+.sidebar-link:hover {
+  background-color: #e0f2f7; /* Bleu clair au survol */
+  color: #2193b0;
+}
+
+.sidebar-link.active {
+  background-color: #2193b0; /* Couleur du lien actif */
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(33, 147, 176, 0.2);
+}
+
+.dashboard-main-content {
+  flex-grow: 1;
+  padding: 2rem;
+  background-color: #f8f9fb;
+  overflow-y: auto; /* Active le défilement si le contenu déborde */
+}
+
+/* Ajustements responsifs */
+@media (max-width: 768px) {
+  .login-card {
+    margin: 1rem;
+    padding: 2rem;
+  }
+
+  .app-header {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .app-header-user {
+    margin-top: 1rem;
+  }
+
+  .main-content-wrapper {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  }
+
+  .sidebar ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sidebar li {
+    margin: 0.5rem;
+  }
+
+  .sidebar-link {
+    border-radius: 8px; /* Entièrement arrondi sur mobile */
+    margin-right: 0;
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .sidebar-link span {
+    display: none; /* Cache le texte sur mobile pour une navigation compacte */
+  }
+}
+
+.dashboard-main-content {
+  flex-grow: 1;
+  padding: 2rem;
+  background-color: #f8f9fb;
+  overflow-y: auto; /* Enable scrolling if content overflows */
+  margin-left: 0; /* Par défaut, pas de marge */
+  /* Ajuster le margin-left pour les grands écrans */
+}
+
+@media (min-width: 1024px) {
+  .dashboard-main-content {
+    margin-left: 250px; /* Laisse de la place pour la sidebar fixe sur grand écran */
+  }
+}
+
+/* --- Icônes générales --- */
+.icon-small {
+  width: 1rem;
+  height: 1rem;
+}
+
+.icon-medium {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+/* --- Styles pour ClinicDashboard.jsx --- */
+
+.clinic-dashboard-container {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) { /* Point de rupture md */
+  .clinic-dashboard-container {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) { /* Point de rupture lg */
+  .clinic-dashboard-container {
+    padding: 2rem;
+  }
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.dashboard-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+@media (min-width: 640px) { /* Point de rupture sm */
+  .dashboard-title {
+    font-size: 1.875rem;
+  }
+}
+
+.dashboard-description {
+  color: #4b5563;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 640px) { /* Point de rupture sm */
+  .dashboard-description {
+    font-size: 1rem;
+  }
+}
+
+.dashboard-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.update-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.new-service-button {
+  padding: 0.5rem 1rem;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border: none;
+  cursor: pointer;
+}
+
+.new-service-button:hover {
+  background-color: #1d4ed8;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) { /* Point de rupture sm */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) { /* Point de rupture lg */
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.main-content-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) { /* Point de rupture lg */
+  .main-content-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* --- Styles pour StatsCard.jsx --- */
+.stats-card {
+  padding: 1.25rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(5px);
+}
+
+.stats-card-color-blue {
+  background-color: rgba(219, 234, 254, 0.7);
+  color: #1e40af;
+}
+
+.stats-card-color-green {
+  background-color: rgba(209, 250, 229, 0.7);
+  color: #065f46;
+}
+
+.stats-card-color-purple {
+  background-color: rgba(237, 222, 255, 0.7);
+  color: #5b21b6;
+}
+
+.stats-card-color-orange {
+  background-color: rgba(255, 237, 213, 0.7);
+  color: #9a3412;
+}
+
+.stats-card-content {
+  display: flex;
+  align-items: center;
+}
+
+.stats-card-icon {
+  width: 2rem;
+  height: 2rem;
+  margin-right: 1rem;
+  padding: 0.25rem;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.stats-card-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.stats-card-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 0.25rem;
+}
+
+.stats-card-trend-info {
+  text-align: right;
+}
+
+.stats-card-trend-value {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.trend-up {
+  color: #16a34a;
+}
+
+.trend-down {
+  color: #dc2626;
+}
+
+.stats-card-trend-icon {
+  width: 1rem;
+  height: 1rem;
+  margin-right: 0.25rem;
+}
+
+/* --- Styles pour AppointmentRequests.jsx --- */
+.appointment-requests-container {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.appointment-requests-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.appointment-requests-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.appointment-request-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: #f9fafb;
+  border-radius: 0.375rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.appointment-request-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.appointment-request-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #4b5563;
+}
+
+.appointment-request-patient {
+  font-weight: 500;
+  color: #111827;
+}
+
+.appointment-request-details {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.appointment-request-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.request-button {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+  color: white;
+  border-radius: 0.375rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.request-button.request-accept {
+  background-color: #22c55e;
+}
+
+.request-button.request-accept:hover {
+  background-color: #16a34a;
+}
+
+.request-button.request-reject {
+  background-color: #ef4444;
+}
+
+.request-button.request-reject:hover {
+  background-color: #dc2626;
+}
+
+.view-all-requests-button {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  background-color: #3b82f6;
+  color: white;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease-in-out;
+  border: none;
+  cursor: pointer;
+}
+
+.view-all-requests-button:hover {
+  background-color: #2563eb;
+}
+
+/* --- Styles pour QuickActions.jsx --- */
+.quick-actions-container {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1rem;
+}
+
+.quick-action-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease-in-out;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.quick-action-button:hover {
+  background-color: #f3f4f6;
+}
+
+.quick-action-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.quick-action-button:nth-child(1) .quick-action-icon {
+  color: #3b82f6;
+}
+.quick-action-button:nth-child(2) .quick-action-icon {
+  color: #22c55e;
+}
+.quick-action-button:nth-child(3) .quick-action-icon {
+  color: #8b5cf6;
+}
+
+.quick-action-text {
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+/* --- Styles pour SecretaryManagement.jsx --- */
+.secretary-management-container {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column; /* Ajouté pour organiser le contenu en colonne */
+}
+
+.secretary-management-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.secretary-management-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex-grow: 1; /* Permet à la liste de prendre de l'espace */
+}
+
+.secretary-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: #f9fafb;
+  border-radius: 0.375rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.secretary-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.secretary-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #4b5563;
+}
+
+.secretary-name {
+  font-weight: 500;
+  color: #111827;
+}
+
+.secretary-email {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.secretary-status {
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+}
+
+.secretary-status.status-active {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.secretary-status.status-inactive {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.secretary-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.secretary-button {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.secretary-button.view-all {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.secretary-button.view-all:hover {
+  background-color: #d1d5db;
+}
+
+.secretary-button.add-new {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.secretary-button.add-new:hover {
+  background-color: #2563eb;
+}
+.secretary-button .icon-small {
+  width: 1rem;
+  height: 1rem;
+}

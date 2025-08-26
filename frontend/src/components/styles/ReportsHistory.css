@@ -1,0 +1,364 @@
+/* --- Styles pour ReportsHistory.jsx --- */
+
+/* Conteneur principal du composant de l'historique et des rapports */
+.reports-history-container {
+  padding: 1.5rem; /* Espacement intérieur */
+  display: flex;
+  flex-direction: column; /* Organise les sections en colonne */
+  gap: 1.5rem; /* Espacement entre les sections */
+}
+
+/* En-tête de la page des rapports */
+.report-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Aligne le titre et le bouton aux extrémités */
+  flex-wrap: wrap; /* Permet le retour à la ligne sur les petits écrans */
+  gap: 1rem; /* Espacement entre les éléments */
+}
+
+/* Titre principal des rapports */
+.report-title {
+  font-size: 1.5rem; /* Taille de police */
+  font-weight: bold; /* Gras */
+  color: #1f2937; /* Couleur du texte */
+}
+
+/* Description sous le titre */
+.report-description {
+  color: #4b5563; /* Couleur du texte */
+  font-size: 0.875rem; /* Petite taille de police */
+}
+
+/* Conteneur des actions (boutons) dans l'en-tête */
+.report-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* Espacement entre les boutons */
+}
+
+/* Bouton d'exportation */
+.export-button {
+  padding: 0.5rem 1rem; /* Espacement intérieur */
+  background-color: #10b981; /* bg-green-600 */
+  color: white; /* text-white */
+  border-radius: 0.5rem; /* rounded-lg */
+  transition: background-color 0.2s ease-in-out; /* transition-colors */
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* space-x-2 */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+  border: none;
+  cursor: pointer;
+}
+
+.export-button:hover {
+  background-color: #059669; /* hover:bg-green-700 */
+}
+
+/* --- Filtres --- */
+.filter-card {
+  background-color: white; /* bg-white */
+  border-radius: 0.75rem; /* rounded-xl */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+  border: 1px solid #e5e7eb; /* border border-gray-100 */
+  padding: 1.5rem; /* p-6 */
+}
+
+.filter-controls {
+  display: flex;
+  flex-direction: column; /* Colonne par défaut pour mobile */
+  gap: 1rem; /* Espacement entre les filtres */
+}
+
+@media (min-width: 640px) { /* sm:flex-row */
+  .filter-controls {
+    flex-direction: row; /* Ligne sur les écrans plus larges */
+  }
+}
+
+.filter-label {
+  display: block; /* block */
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 500; /* font-medium */
+  color: #374151; /* text-gray-700 */
+  margin-bottom: 0.25rem; /* mb-1 */
+}
+
+.filter-select {
+  padding: 0.5rem 0.75rem; /* px-3 py-2 */
+  border: 1px solid #d1d5db; /* border border-gray-300 */
+  border-radius: 0.5rem; /* rounded-lg */
+  outline: none; /* focus:outline-none */
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; /* focus:ring-2 focus:ring-blue-500 focus:border-transparent */
+  width: 100%; /* Assure que le select prend toute la largeur disponible */
+}
+
+.filter-select:focus {
+  border-color: #3b82f6; /* Bordure bleue au focus */
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25); /* Ombre bleue au focus */
+}
+
+/* --- Grille des statistiques principales --- */
+.stats-grid-reports {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); /* 1 colonne par défaut */
+  gap: 1.5rem; /* Espacement entre les cartes */
+}
+
+@media (min-width: 768px) { /* md:grid-cols-2 */
+  .stats-grid-reports {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) { /* lg:grid-cols-4 */
+  .stats-grid-reports {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Carte de statistique individuelle */
+.stat-card-report {
+  background-color: white; /* bg-white */
+  border-radius: 0.75rem; /* rounded-xl */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+  border: 1px solid #e5e7eb; /* border border-gray-100 */
+  padding: 1.5rem; /* p-6 */
+}
+
+.stat-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Aligne les textes et l'icône aux extrémités */
+}
+
+.stat-label {
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 500; /* font-medium */
+  color: #4b5563; /* text-gray-600 */
+  margin-bottom: 0.25rem; /* mb-1 */
+}
+
+.stat-value {
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: bold; /* font-bold */
+  color: #1f2937; /* text-gray-900 */
+}
+
+.stat-trend {
+  display: flex;
+  align-items: center;
+  margin-top: 0.5rem; /* mt-2 */
+}
+
+.trend-icon-up {
+  width: 1rem; /* w-4 */
+  height: 1rem; /* h-4 */
+  color: #10b981; /* text-green-600 */
+  margin-right: 0.25rem; /* mr-1 */
+}
+
+.stat-trend-value-up {
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 500; /* font-medium */
+  color: #10b981; /* text-green-600 */
+}
+
+/* Styles pour l'icône de la carte */
+.stat-icon-wrapper {
+  padding: 0.75rem; /* p-3 */
+  border-radius: 0.5rem; /* rounded-lg */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; /* Empêche l'icône de rétrécir */
+}
+
+.stat-icon {
+  width: 1.5rem; /* w-6 */
+  height: 1.5rem; /* h-6 */
+  color: white; /* text-white */
+}
+
+/* Couleurs spécifiques pour les wrappers d'icônes */
+.stat-icon-blue {
+  background-color: #2563eb; /* bg-blue-600 */
+}
+
+.stat-icon-green {
+  background-color: #10b981; /* bg-green-600 */
+}
+
+.stat-icon-purple {
+  background-color: #9333ea; /* bg-purple-600 */
+}
+
+.stat-icon-orange {
+  background-color: #ea580c; /* bg-orange-600 */
+}
+
+/* --- Grille des détails par service et médecin --- */
+.reports-grid-details {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); /* 1 colonne par défaut */
+  gap: 1.5rem; /* Espacement entre les cartes */
+}
+
+@media (min-width: 1024px) { /* lg:grid-cols-2 */
+  .reports-grid-details {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Carte de performance (par service ou par médecin) */
+.performance-card {
+  background-color: white; /* bg-white */
+  border-radius: 0.75rem; /* rounded-xl */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+  border: 1px solid #e5e7eb; /* border border-gray-100 */
+}
+
+.performance-header {
+  padding: 1.5rem; /* p-6 */
+  border-bottom: 1px solid #e5e7eb; /* border-b border-gray-100 */
+}
+
+.performance-title {
+  font-size: 1.125rem; /* text-lg */
+  font-weight: 600; /* font-semibold */
+  color: #1f2937; /* text-gray-900 */
+}
+
+.performance-list-wrapper {
+  padding: 1.5rem; /* p-6 */
+}
+
+.performance-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem; /* space-y-4 */
+}
+
+.performance-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Aligne les détails et le résumé aux extrémités */
+  padding: 1rem; /* p-4 */
+  background-color: #f9fafb; /* bg-gray-50 */
+  border-radius: 0.5rem; /* rounded-lg */
+  flex-wrap: wrap; /* Pour la responsivité */
+  gap: 0.5rem; /* Ajout d'un petit gap pour éviter le chevauchement sur petits écrans */
+}
+
+.performance-item-details {
+  flex-grow: 1;
+}
+
+.performance-item-name {
+  font-weight: 500; /* font-medium */
+  color: #1f2937; /* text-gray-900 */
+}
+
+.performance-item-count {
+  font-size: 0.875rem; /* text-sm */
+  color: #4b5563; /* text-gray-600 */
+}
+
+.performance-item-summary {
+  text-align: right;
+  flex-shrink: 0; /* Empêche le résumé de rétrécir */
+}
+
+.performance-item-revenue {
+  font-weight: 600; /* font-semibold */
+  color: #1f2937; /* text-gray-900 */
+}
+
+.performance-item-avg {
+  font-size: 0.875rem; /* text-sm */
+  color: #4b5563; /* text-gray-600 */
+}
+
+/* --- Analyse des rendez-vous --- */
+.appointments-analysis-card {
+  background-color: white; /* bg-white */
+  border-radius: 0.75rem; /* rounded-xl */
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+  border: 1px solid #e5e7eb; /* border border-gray-100 */
+  margin-top: 1.5rem; /* space-y-6 */
+}
+
+.appointments-analysis-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); /* 1 colonne par défaut */
+  gap: 1.5rem; /* Espacement entre les items */
+  padding: 1.5rem; /* p-6 */
+}
+
+@media (min-width: 768px) { /* md:grid-cols-4 */
+  .appointments-analysis-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.appointment-analysis-item {
+  text-align: center; /* text-center */
+}
+
+.analysis-circle {
+  width: 4rem; /* w-16 */
+  height: 4rem; /* h-16 */
+  border-radius: 9999px; /* rounded-full */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto; /* mx-auto */
+  margin-bottom: 0.75rem; /* mb-3 */
+}
+
+.analysis-value {
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: bold; /* font-bold */
+}
+
+/* Couleurs des cercles d'analyse */
+.analysis-circle-green {
+  background-color: #d1fae5; /* bg-green-100 */
+}
+.analysis-circle-green .analysis-value {
+  color: #059669; /* text-green-600 */
+}
+
+.analysis-circle-yellow {
+  background-color: #fef9c3; /* bg-yellow-100 */
+}
+.analysis-circle-yellow .analysis-value {
+  color: #d97706; /* text-yellow-600 */
+}
+
+.analysis-circle-red {
+  background-color: #fee2e2; /* bg-red-100 */
+}
+.analysis-circle-red .analysis-value {
+  color: #dc2626; /* text-red-600 */
+}
+
+.analysis-circle-blue {
+  background-color: #dbeafe; /* bg-blue-100 */
+}
+.analysis-circle-blue .analysis-value {
+  color: #2563eb; /* text-blue-600 */
+}
+
+.analysis-title {
+  font-weight: 500; /* font-medium */
+  color: #1f2937; /* text-gray-900 */
+}
+
+.analysis-percentage,
+.analysis-period-change {
+  font-size: 0.875rem; /* text-sm */
+  color: #4b5563; /* text-gray-600 */
+}

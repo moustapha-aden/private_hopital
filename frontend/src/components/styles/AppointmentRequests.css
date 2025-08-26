@@ -1,0 +1,112 @@
+/* Carte principale */
+.appointment-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Titre */
+.appointment-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+/* Liste */
+.appointment-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.appointment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  margin-bottom: 12px;
+}
+
+/* Infos patient */
+.appointment-info {
+  display: flex;
+  align-items: center;
+}
+
+.appointment-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  color: #666;
+}
+
+.appointment-patient {
+  font-weight: 500;
+  color: #111;
+  margin: 0;
+}
+
+.appointment-detail {
+  font-size: 14px;
+  color: #666;
+  margin: 2px 0 0 0;
+}
+
+/* Boutons */
+.appointment-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+/* Accepter */
+.btn.accept {
+  background: #28a745;
+  color: white;
+}
+
+.btn.accept:hover {
+  background: #218838;
+}
+
+/* Refuser */
+.btn.decline {
+  background: #dc3545;
+  color: white;
+}
+
+.btn.decline:hover {
+  background: #c82333;
+}
+
+/* Voir toutes */
+.btn.see-all {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border-radius: 8px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+.btn.see-all:hover {
+  background: #0069d9;
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

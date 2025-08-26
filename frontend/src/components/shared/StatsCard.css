@@ -1,0 +1,85 @@
+.stats-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  background: rgba(255, 255, 255, 0.9);
+  transition: transform 0.2s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Couleurs */
+.card-blue {
+  background-color: #e0f0ff;
+  color: #004b8d;
+}
+
+.card-green {
+  background-color: #e6f9ed;
+  color: #006644;
+}
+
+.card-purple {
+  background-color: #f0e6ff;
+  color: #4b0082;
+}
+
+.card-orange {
+  background-color: #fff4e0;
+  color: #b35900;
+}
+
+/* Contenu */
+.stats-left {
+  display: flex;
+  align-items: center;
+}
+
+.stats-icon {
+  width: 32px;
+  height: 32px;
+  margin-right: 12px;
+  padding: 6px;
+  border-radius: 50%;
+  background-color: rgba(255,255,255,0.6);
+}
+
+.stats-title {
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.8;
+  margin: 0;
+}
+
+.stats-value {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+/* Tendance */
+.stats-trend {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.trend-up {
+  color: #008000;
+}
+
+.trend-down {
+  color: #d32f2f;
+}
+
+.trend-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 5px;
+}
